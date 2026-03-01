@@ -1,2 +1,14 @@
 hcloud_token = "your-hetzner-api-token-here"
 server_name  = "elshaseries-prod"
+
+# --- Application Symfony ---
+domain           = "keobat.example.com"
+admin_email      = "admin@example.com"
+db_name          = "keobat"
+db_user          = "keobat"
+db_password      = "change-me-strong-password"
+db_root_password = "change-me-root-password"
+app_user         = "deploy"
+app_path         = "/var/www/keobat"
+php_version      = "8.3"
+node_version     = "22"
